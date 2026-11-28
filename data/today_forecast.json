@@ -12,12 +12,12 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-11-28T14:53:41.716452+00:00",
-    "forecastDate": "2026-11-28T08:00:00-06:00",
-    "periodName": "Today",
-    "summary": "Slight Chance Rain Showers then Sunny",
+    "generatedAt": "2026-11-28T21:58:48.313405+00:00",
+    "forecastDate": "2026-11-28T15:00:00-06:00",
+    "periodName": "This Afternoon",
+    "summary": "Sunny",
     "highTemperatureF": 52,
-    "windSpeedMph": 12,
+    "windSpeedMph": 10,
     "windDirectionCardinal": "SW",
     "windDirectionDegrees": 225
   }
