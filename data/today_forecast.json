@@ -12,13 +12,13 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-11-29T02:53:34.624101+00:00",
+    "generatedAt": "2026-11-29T11:20:50.655603+00:00",
     "forecastDate": "2026-11-29T06:00:00-06:00",
     "periodName": "Sunday",
     "summary": "Rain",
-    "highTemperatureF": 47,
-    "windSpeedMph": 10,
-    "windDirectionCardinal": "N",
-    "windDirectionDegrees": 0
+    "highTemperatureF": 46,
+    "windSpeedMph": 12,
+    "windDirectionCardinal": "NNW",
+    "windDirectionDegrees": 338
   }
 }
