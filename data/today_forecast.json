@@ -12,13 +12,13 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-04T08:49:30.564346+00:00",
-    "forecastDate": "2026-12-04T06:00:00-06:00",
-    "periodName": "Friday",
-    "summary": "Rain",
+    "generatedAt": "2026-12-04T17:38:40.045203+00:00",
+    "forecastDate": "2026-12-04T10:00:00-06:00",
+    "periodName": "Today",
+    "summary": "Chance Rain then Slight Chance Drizzle",
     "highTemperatureF": 57,
-    "windSpeedMph": 15,
-    "windDirectionCardinal": "S",
-    "windDirectionDegrees": 180
+    "windSpeedMph": 12,
+    "windDirectionCardinal": "SSW",
+    "windDirectionDegrees": 202
   }
 }
