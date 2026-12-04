@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:30:45.993920+00:00",
+  "generated_at": "2026-12-04T08:49:30.763404+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,12 +9,12 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-03T15:30:45.816083+00:00",
-    "forecastDate": "2026-12-03T09:00:00-06:00",
-    "periodName": "Today",
-    "summary": "Mostly Cloudy",
+    "generatedAt": "2026-12-04T08:49:30.564346+00:00",
+    "forecastDate": "2026-12-04T06:00:00-06:00",
+    "periodName": "Friday",
+    "summary": "Rain",
     "highTemperatureF": 57,
-    "windSpeedMph": 8,
+    "windSpeedMph": 15,
     "windDirectionCardinal": "S",
     "windDirectionDegrees": 180
   },
@@ -24,7 +24,7 @@
       "tolerance": 5
     },
     "wind_speed_mph": {
-      "target": 8,
+      "target": 15,
       "tolerance": 5
     },
     "wind_direction_degrees": {
@@ -33,25 +33,61 @@
     }
   },
   "results": {
-    "matched_game_count": 3,
+    "matched_game_count": 6,
     "averages": {
-      "runs": 11.0,
-      "home_runs": 3.0,
-      "game_time_minutes": 182.67
+      "runs": 6.67,
+      "home_runs": 1.83,
+      "game_time_minutes": 167.17
     }
   },
   "matches": [
     {
-      "date": "2025-04-22",
-      "historical_temperature_f": 54.5,
-      "historical_wind_speed_mph": 9.7,
-      "historical_wind_direction_degrees": 171,
-      "total_runs": 21,
-      "total_home_runs": 6,
-      "game_time_minutes": 201,
-      "temperature_delta": 2.5,
+      "date": "2024-05-16",
+      "historical_temperature_f": 61.0,
+      "historical_wind_speed_mph": 15.1,
+      "historical_wind_direction_degrees": 197,
+      "total_runs": 9,
+      "total_home_runs": 3,
+      "game_time_minutes": 147,
+      "temperature_delta": 4.0,
+      "wind_speed_delta": 0.1,
+      "wind_direction_delta": 17.0
+    },
+    {
+      "date": "2024-05-07",
+      "historical_temperature_f": 60.8,
+      "historical_wind_speed_mph": 19.8,
+      "historical_wind_direction_degrees": 165,
+      "total_runs": 5,
+      "total_home_runs": 3,
+      "game_time_minutes": 151,
+      "temperature_delta": 3.8,
+      "wind_speed_delta": 4.8,
+      "wind_direction_delta": 15.0
+    },
+    {
+      "date": "2023-05-07",
+      "historical_temperature_f": 60.8,
+      "historical_wind_speed_mph": 16.7,
+      "historical_wind_direction_degrees": 165,
+      "total_runs": 9,
+      "total_home_runs": 1,
+      "game_time_minutes": 229,
+      "temperature_delta": 3.8,
       "wind_speed_delta": 1.7,
-      "wind_direction_delta": 9.0
+      "wind_direction_delta": 15.0
+    },
+    {
+      "date": "2023-05-05",
+      "historical_temperature_f": 60.4,
+      "historical_wind_speed_mph": 17.5,
+      "historical_wind_direction_degrees": 158,
+      "total_runs": 5,
+      "total_home_runs": 1,
+      "game_time_minutes": 129,
+      "temperature_delta": 3.4,
+      "wind_speed_delta": 2.5,
+      "wind_direction_delta": 22.0
     },
     {
       "date": "2023-04-10",
@@ -62,7 +98,7 @@
       "total_home_runs": 1,
       "game_time_minutes": 158,
       "temperature_delta": 2.7,
-      "wind_speed_delta": 4.6,
+      "wind_speed_delta": 2.4,
       "wind_direction_delta": 4.0
     },
     {
@@ -74,7 +110,7 @@
       "total_home_runs": 2,
       "game_time_minutes": 189,
       "temperature_delta": 4.8,
-      "wind_speed_delta": 5.0,
+      "wind_speed_delta": 2.0,
       "wind_direction_delta": 20.0
     }
   ]
