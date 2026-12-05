@@ -12,13 +12,13 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-05T17:39:48.025818+00:00",
-    "forecastDate": "2026-12-05T11:00:00-06:00",
-    "periodName": "Today",
-    "summary": "Patchy Drizzle",
-    "highTemperatureF": 54,
+    "generatedAt": "2026-12-05T23:42:30.638538+00:00",
+    "forecastDate": "2026-12-05T17:00:00-06:00",
+    "periodName": "This Afternoon",
+    "summary": "Patchy Fog",
+    "highTemperatureF": 53,
     "windSpeedMph": 5,
-    "windDirectionCardinal": "NE",
-    "windDirectionDegrees": 45
+    "windDirectionCardinal": "W",
+    "windDirectionDegrees": 270
   }
 }
