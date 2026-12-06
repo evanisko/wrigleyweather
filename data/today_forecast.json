@@ -12,13 +12,13 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-06T05:18:46.445038+00:00",
-    "forecastDate": "2026-12-06T06:00:00-06:00",
-    "periodName": "Sunday",
+    "generatedAt": "2026-12-06T15:01:07.944087+00:00",
+    "forecastDate": "2026-12-06T09:00:00-06:00",
+    "periodName": "Today",
     "summary": "Rain",
-    "highTemperatureF": 50,
-    "windSpeedMph": 12,
-    "windDirectionCardinal": "NE",
-    "windDirectionDegrees": 45
+    "highTemperatureF": 51,
+    "windSpeedMph": 15,
+    "windDirectionCardinal": "N",
+    "windDirectionDegrees": 0
   }
 }
