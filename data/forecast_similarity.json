@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:55:59.028153+00:00",
+  "generated_at": "2026-12-08T15:07:50.541237+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,10 +9,10 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-08T03:55:58.855031+00:00",
-    "forecastDate": "2026-12-08T06:00:00-06:00",
-    "periodName": "Tuesday",
-    "summary": "Sunny",
+    "generatedAt": "2026-12-08T15:07:50.372946+00:00",
+    "forecastDate": "2026-12-08T09:00:00-06:00",
+    "periodName": "Today",
+    "summary": "Mostly Sunny",
     "highTemperatureF": 47,
     "windSpeedMph": 12,
     "windDirectionCardinal": "WSW",
