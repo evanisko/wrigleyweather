@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:46:45.078927+00:00",
+  "generated_at": "2026-12-11T11:19:09.827133+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,26 +9,26 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-10T21:46:44.938439+00:00",
-    "forecastDate": "2026-12-10T15:00:00-06:00",
-    "periodName": "This Afternoon",
-    "summary": "Cloudy",
-    "highTemperatureF": 46,
-    "windSpeedMph": 15,
-    "windDirectionCardinal": "NW",
-    "windDirectionDegrees": 315
+    "generatedAt": "2026-12-11T11:19:09.676263+00:00",
+    "forecastDate": "2026-12-11T06:00:00-06:00",
+    "periodName": "Friday",
+    "summary": "Sunny",
+    "highTemperatureF": 42,
+    "windSpeedMph": 8,
+    "windDirectionCardinal": "WSW",
+    "windDirectionDegrees": 248
   },
   "criteria": {
     "temperature_f": {
-      "target": 46,
+      "target": 42,
       "tolerance": 5
     },
     "wind_speed_mph": {
-      "target": 15,
+      "target": 8,
       "tolerance": 5
     },
     "wind_direction_degrees": {
-      "target": 315,
+      "target": 248,
       "tolerance": 22
     }
   },

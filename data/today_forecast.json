@@ -12,13 +12,13 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-10T21:46:44.938439+00:00",
-    "forecastDate": "2026-12-10T15:00:00-06:00",
-    "periodName": "This Afternoon",
-    "summary": "Cloudy",
-    "highTemperatureF": 46,
-    "windSpeedMph": 15,
-    "windDirectionCardinal": "NW",
-    "windDirectionDegrees": 315
+    "generatedAt": "2026-12-11T11:19:09.676263+00:00",
+    "forecastDate": "2026-12-11T06:00:00-06:00",
+    "periodName": "Friday",
+    "summary": "Sunny",
+    "highTemperatureF": 42,
+    "windSpeedMph": 8,
+    "windDirectionCardinal": "WSW",
+    "windDirectionDegrees": 248
   }
 }
