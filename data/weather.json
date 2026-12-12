@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T04:56:34.802609+00:00",
+  "generatedAt": "2026-12-12T20:23:32.676938+00:00",
   "location": {
     "name": "Wrigley Field",
     "city": "Chicago, IL",
@@ -14,41 +14,41 @@
     "observationStationId": "KMDW"
   },
   "current": {
-    "updatedAt": "2026-12-12T04:20:00+00:00",
-    "summary": "Clear",
-    "temperatureF": 39,
-    "feelsLikeF": 32,
-    "heatIndexF": 32,
-    "windChillF": 32,
-    "humidityPercent": 70,
-    "rainChancePercent": 0,
-    "comfort": "Fair",
+    "updatedAt": "2026-12-12T20:00:00+00:00",
+    "summary": "Partly Cloudy and Windy",
+    "temperatureF": 55,
+    "feelsLikeF": 55,
+    "heatIndexF": 55,
+    "windChillF": 55,
+    "humidityPercent": 51,
+    "rainChancePercent": 4,
+    "comfort": "Excellent",
     "wind": {
-      "speedMph": 11,
+      "speedMph": 22,
       "directionCardinal": "S",
-      "label": "11 mph S"
+      "label": "22 mph S"
     }
   },
   "forecast": [
     {
-      "date": "2026-12-12T06:00:00-06:00",
+      "date": "2026-12-12T14:00:00-06:00",
       "label": "Sat",
-      "summary": "Mostly Sunny then Slight Chance Rain Showers",
-      "highF": 55,
-      "lowF": 36
+      "summary": "Mostly Cloudy",
+      "highF": 56,
+      "lowF": 34
     },
     {
       "date": "2026-12-13T06:00:00-06:00",
       "label": "Sun",
-      "summary": "Mostly Cloudy",
+      "summary": "Partly Sunny",
       "highF": 42,
       "lowF": 33
     },
     {
       "date": "2026-12-14T06:00:00-06:00",
       "label": "Mon",
-      "summary": "Chance Rain And Snow",
-      "highF": 39,
+      "summary": "Mostly Cloudy then Chance Snow",
+      "highF": 40,
       "lowF": 28
     }
   ]
