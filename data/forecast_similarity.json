@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:19:09.827133+00:00",
+  "generated_at": "2026-12-12T04:56:35.112599+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,36 +9,61 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-11T11:19:09.676263+00:00",
-    "forecastDate": "2026-12-11T06:00:00-06:00",
-    "periodName": "Friday",
-    "summary": "Sunny",
-    "highTemperatureF": 42,
-    "windSpeedMph": 8,
-    "windDirectionCardinal": "WSW",
-    "windDirectionDegrees": 248
+    "generatedAt": "2026-12-12T04:56:34.907536+00:00",
+    "forecastDate": "2026-12-12T06:00:00-06:00",
+    "periodName": "Saturday",
+    "summary": "Mostly Sunny then Slight Chance Rain Showers",
+    "highTemperatureF": 55,
+    "windSpeedMph": 20,
+    "windDirectionCardinal": "SSW",
+    "windDirectionDegrees": 202
   },
   "criteria": {
     "temperature_f": {
-      "target": 42,
+      "target": 55,
       "tolerance": 5
     },
     "wind_speed_mph": {
-      "target": 8,
+      "target": 20,
       "tolerance": 5
     },
     "wind_direction_degrees": {
-      "target": 248,
+      "target": 202,
       "tolerance": 22
     }
   },
   "results": {
-    "matched_game_count": 0,
+    "matched_game_count": 2,
     "averages": {
-      "runs": null,
-      "home_runs": null,
-      "game_time_minutes": null
+      "runs": 11.5,
+      "home_runs": 4.0,
+      "game_time_minutes": 187.0
     }
   },
-  "matches": []
+  "matches": [
+    {
+      "date": "2021-04-23",
+      "historical_temperature_f": 50.7,
+      "historical_wind_speed_mph": 17.4,
+      "historical_wind_direction_degrees": 222,
+      "total_runs": 17,
+      "total_home_runs": 6,
+      "game_time_minutes": 186,
+      "temperature_delta": 4.3,
+      "wind_speed_delta": 2.6,
+      "wind_direction_delta": 20.0
+    },
+    {
+      "date": "2021-04-03",
+      "historical_temperature_f": 50.5,
+      "historical_wind_speed_mph": 19.8,
+      "historical_wind_direction_degrees": 224,
+      "total_runs": 6,
+      "total_home_runs": 2,
+      "game_time_minutes": 188,
+      "temperature_delta": 4.5,
+      "wind_speed_delta": 0.2,
+      "wind_direction_delta": 22.0
+    }
+  ]
 }
