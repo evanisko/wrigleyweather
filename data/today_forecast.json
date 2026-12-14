@@ -12,13 +12,13 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-14T00:33:56.276813+00:00",
-    "forecastDate": "2026-12-14T06:00:00-06:00",
-    "periodName": "Monday",
+    "generatedAt": "2026-12-14T15:08:25.551764+00:00",
+    "forecastDate": "2026-12-14T09:00:00-06:00",
+    "periodName": "Today",
     "summary": "Chance Snow",
-    "highTemperatureF": 40,
-    "windSpeedMph": 12,
-    "windDirectionCardinal": "N",
-    "windDirectionDegrees": 0
+    "highTemperatureF": 39,
+    "windSpeedMph": 15,
+    "windDirectionCardinal": "NNE",
+    "windDirectionDegrees": 22
   }
 }
