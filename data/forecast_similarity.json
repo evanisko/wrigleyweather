@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:43:42.697601+00:00",
+  "generated_at": "2026-12-16T23:41:57.841773+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,18 +9,18 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-16T17:43:42.580286+00:00",
-    "forecastDate": "2026-12-16T11:00:00-06:00",
-    "periodName": "Today",
-    "summary": "Mostly Sunny",
-    "highTemperatureF": 33,
+    "generatedAt": "2026-12-16T23:41:57.652671+00:00",
+    "forecastDate": "2026-12-16T17:00:00-06:00",
+    "periodName": "This Afternoon",
+    "summary": "Partly Sunny",
+    "highTemperatureF": 34,
     "windSpeedMph": 10,
-    "windDirectionCardinal": "SSW",
-    "windDirectionDegrees": 202
+    "windDirectionCardinal": "S",
+    "windDirectionDegrees": 180
   },
   "criteria": {
     "temperature_f": {
-      "target": 33,
+      "target": 34,
       "tolerance": 5
     },
     "wind_speed_mph": {
@@ -28,30 +28,17 @@
       "tolerance": 5
     },
     "wind_direction_degrees": {
-      "target": 202,
+      "target": 180,
       "tolerance": 22
     }
   },
   "results": {
-    "matched_game_count": 1,
+    "matched_game_count": 0,
     "averages": {
-      "runs": 20.0,
-      "home_runs": 3.0,
-      "game_time_minutes": 207.0
+      "runs": null,
+      "home_runs": null,
+      "game_time_minutes": null
     }
   },
-  "matches": [
-    {
-      "date": "2021-04-21",
-      "historical_temperature_f": 36.3,
-      "historical_wind_speed_mph": 11.9,
-      "historical_wind_direction_degrees": 208,
-      "total_runs": 20,
-      "total_home_runs": 3,
-      "game_time_minutes": 207,
-      "temperature_delta": 3.3,
-      "wind_speed_delta": 1.9,
-      "wind_direction_delta": 6.0
-    }
-  ]
+  "matches": []
 }
