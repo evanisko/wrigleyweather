@@ -12,12 +12,12 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-17T04:15:17.377861+00:00",
+    "generatedAt": "2026-12-17T11:23:59.039251+00:00",
     "forecastDate": "2026-12-17T06:00:00-06:00",
     "periodName": "Thursday",
     "summary": "Snow",
-    "highTemperatureF": 35,
-    "windSpeedMph": 12,
+    "highTemperatureF": 36,
+    "windSpeedMph": 10,
     "windDirectionCardinal": "WSW",
     "windDirectionDegrees": 248
   }
