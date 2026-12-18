@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:25:49.794021+00:00",
+  "generated_at": "2026-12-18T23:16:35.710273+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,22 +9,22 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-18T19:25:49.637782+00:00",
-    "forecastDate": "2026-12-18T13:00:00-06:00",
+    "generatedAt": "2026-12-18T23:16:35.520888+00:00",
+    "forecastDate": "2026-12-18T17:00:00-06:00",
     "periodName": "This Afternoon",
     "summary": "Mostly Sunny",
-    "highTemperatureF": 34,
-    "windSpeedMph": 8,
+    "highTemperatureF": 35,
+    "windSpeedMph": 5,
     "windDirectionCardinal": "NNW",
     "windDirectionDegrees": 338
   },
   "criteria": {
     "temperature_f": {
-      "target": 34,
+      "target": 35,
       "tolerance": 5
     },
     "wind_speed_mph": {
-      "target": 8,
+      "target": 5,
       "tolerance": 5
     },
     "wind_direction_degrees": {

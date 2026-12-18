@@ -12,12 +12,12 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-18T19:25:49.637782+00:00",
-    "forecastDate": "2026-12-18T13:00:00-06:00",
+    "generatedAt": "2026-12-18T23:16:35.520888+00:00",
+    "forecastDate": "2026-12-18T17:00:00-06:00",
     "periodName": "This Afternoon",
     "summary": "Mostly Sunny",
-    "highTemperatureF": 34,
-    "windSpeedMph": 8,
+    "highTemperatureF": 35,
+    "windSpeedMph": 5,
     "windDirectionCardinal": "NNW",
     "windDirectionDegrees": 338
   }
