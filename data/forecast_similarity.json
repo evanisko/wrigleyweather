@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:08:43.550036+00:00",
+  "generated_at": "2026-12-18T07:38:02.337597+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,18 +9,18 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-18T01:08:43.374975+00:00",
+    "generatedAt": "2026-12-18T07:38:01.984995+00:00",
     "forecastDate": "2026-12-18T06:00:00-06:00",
     "periodName": "Friday",
-    "summary": "Mostly Sunny",
-    "highTemperatureF": 33,
+    "summary": "Partly Sunny",
+    "highTemperatureF": 35,
     "windSpeedMph": 8,
-    "windDirectionCardinal": "WNW",
-    "windDirectionDegrees": 292
+    "windDirectionCardinal": "NW",
+    "windDirectionDegrees": 315
   },
   "criteria": {
     "temperature_f": {
-      "target": 33,
+      "target": 35,
       "tolerance": 5
     },
     "wind_speed_mph": {
@@ -28,7 +28,7 @@
       "tolerance": 5
     },
     "wind_direction_degrees": {
-      "target": 292,
+      "target": 315,
       "tolerance": 22
     }
   },
