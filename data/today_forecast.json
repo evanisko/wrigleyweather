@@ -12,12 +12,12 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-19T09:48:05.703291+00:00",
-    "forecastDate": "2026-12-19T06:00:00-06:00",
-    "periodName": "Saturday",
+    "generatedAt": "2026-12-19T15:17:59.953501+00:00",
+    "forecastDate": "2026-12-19T09:00:00-06:00",
+    "periodName": "Today",
     "summary": "Mostly Cloudy",
     "highTemperatureF": 41,
-    "windSpeedMph": 15,
+    "windSpeedMph": 18,
     "windDirectionCardinal": "SW",
     "windDirectionDegrees": 225
   }
