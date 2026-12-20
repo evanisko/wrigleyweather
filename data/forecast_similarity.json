@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:28:41.381425+00:00",
+  "generated_at": "2026-12-20T13:59:22.448770+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,9 +9,9 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-20T07:28:41.210918+00:00",
-    "forecastDate": "2026-12-20T06:00:00-06:00",
-    "periodName": "Sunday",
+    "generatedAt": "2026-12-20T13:59:22.278726+00:00",
+    "forecastDate": "2026-12-20T07:00:00-06:00",
+    "periodName": "Today",
     "summary": "Partly Sunny",
     "highTemperatureF": 45,
     "windSpeedMph": 10,
