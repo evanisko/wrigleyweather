@@ -12,10 +12,10 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-20T13:59:22.278726+00:00",
-    "forecastDate": "2026-12-20T07:00:00-06:00",
-    "periodName": "Today",
-    "summary": "Partly Sunny",
+    "generatedAt": "2026-12-20T18:12:26.202201+00:00",
+    "forecastDate": "2026-12-20T12:00:00-06:00",
+    "periodName": "This Afternoon",
+    "summary": "Mostly Sunny",
     "highTemperatureF": 45,
     "windSpeedMph": 10,
     "windDirectionCardinal": "SW",
