@@ -12,12 +12,12 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-23T16:12:43.489157+00:00",
-    "forecastDate": "2026-12-23T10:00:00-06:00",
-    "periodName": "Today",
+    "generatedAt": "2026-12-23T21:46:17.525941+00:00",
+    "forecastDate": "2026-12-23T15:00:00-06:00",
+    "periodName": "This Afternoon",
     "summary": "Rain Showers",
     "highTemperatureF": 57,
-    "windSpeedMph": 22,
+    "windSpeedMph": 15,
     "windDirectionCardinal": "SSE",
     "windDirectionDegrees": 158
   }
