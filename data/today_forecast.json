@@ -12,13 +12,13 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-22T21:46:55.151087+00:00",
-    "forecastDate": "2026-12-22T15:00:00-06:00",
-    "periodName": "This Afternoon",
-    "summary": "Slight Chance Rain Showers",
-    "highTemperatureF": 58,
-    "windSpeedMph": 20,
-    "windDirectionCardinal": "S",
-    "windDirectionDegrees": 180
+    "generatedAt": "2026-12-23T01:55:10.911865+00:00",
+    "forecastDate": "2026-12-23T06:00:00-06:00",
+    "periodName": "Wednesday",
+    "summary": "Showers And Thunderstorms Likely then Slight Chance Showers And Thunderstorms",
+    "highTemperatureF": 57,
+    "windSpeedMph": 22,
+    "windDirectionCardinal": "SSE",
+    "windDirectionDegrees": 158
   }
 }
