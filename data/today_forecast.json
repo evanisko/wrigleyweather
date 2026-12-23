@@ -12,11 +12,11 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-23T01:55:10.911865+00:00",
+    "generatedAt": "2026-12-23T08:10:37.609152+00:00",
     "forecastDate": "2026-12-23T06:00:00-06:00",
     "periodName": "Wednesday",
-    "summary": "Showers And Thunderstorms Likely then Slight Chance Showers And Thunderstorms",
-    "highTemperatureF": 57,
+    "summary": "Rain Showers",
+    "highTemperatureF": 56,
     "windSpeedMph": 22,
     "windDirectionCardinal": "SSE",
     "windDirectionDegrees": 158
