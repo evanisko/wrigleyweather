@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:44:07.290819+00:00",
+  "generated_at": "2026-12-24T16:58:11.668423+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,12 +9,12 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-24T09:44:07.109654+00:00",
-    "forecastDate": "2026-12-24T06:00:00-06:00",
-    "periodName": "Thursday",
-    "summary": "Scattered Snow Showers",
+    "generatedAt": "2026-12-24T16:58:11.513476+00:00",
+    "forecastDate": "2026-12-24T10:00:00-06:00",
+    "periodName": "Today",
+    "summary": "Chance Snow Showers",
     "highTemperatureF": 27,
-    "windSpeedMph": 28,
+    "windSpeedMph": 25,
     "windDirectionCardinal": "WSW",
     "windDirectionDegrees": 248
   },
@@ -24,7 +24,7 @@
       "tolerance": 5
     },
     "wind_speed_mph": {
-      "target": 28,
+      "target": 25,
       "tolerance": 5
     },
     "wind_direction_degrees": {
