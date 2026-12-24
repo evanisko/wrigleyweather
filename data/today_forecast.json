@@ -12,11 +12,11 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-24T02:09:04.418658+00:00",
+    "generatedAt": "2026-12-24T09:44:07.109654+00:00",
     "forecastDate": "2026-12-24T06:00:00-06:00",
     "periodName": "Thursday",
-    "summary": "Chance Snow then Scattered Snow Showers",
-    "highTemperatureF": 29,
+    "summary": "Scattered Snow Showers",
+    "highTemperatureF": 27,
     "windSpeedMph": 28,
     "windDirectionCardinal": "WSW",
     "windDirectionDegrees": 248
