@@ -12,13 +12,13 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-25T16:58:36.721744+00:00",
-    "forecastDate": "2026-12-25T10:00:00-06:00",
+    "generatedAt": "2026-12-25T21:51:17.384499+00:00",
+    "forecastDate": "2026-12-25T15:00:00-06:00",
     "periodName": "Christmas Day",
-    "summary": "Sunny",
+    "summary": "Mostly Sunny",
     "highTemperatureF": 35,
-    "windSpeedMph": 18,
-    "windDirectionCardinal": "WSW",
-    "windDirectionDegrees": 248
+    "windSpeedMph": 15,
+    "windDirectionCardinal": "SW",
+    "windDirectionDegrees": 225
   }
 }
