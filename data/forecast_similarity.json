@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:17:30.332000+00:00",
+  "generated_at": "2026-12-26T15:27:54.166664+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,9 +9,9 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-26T08:17:30.189792+00:00",
-    "forecastDate": "2026-12-26T06:00:00-06:00",
-    "periodName": "Saturday",
+    "generatedAt": "2026-12-26T15:27:54.040457+00:00",
+    "forecastDate": "2026-12-26T09:00:00-06:00",
+    "periodName": "Today",
     "summary": "Mostly Cloudy",
     "highTemperatureF": 44,
     "windSpeedMph": 8,
