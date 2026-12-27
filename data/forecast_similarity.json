@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:51:12.500414+00:00",
+  "generated_at": "2026-12-27T10:53:59.735057+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,18 +9,18 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-27T03:51:12.230140+00:00",
+    "generatedAt": "2026-12-27T10:53:59.593075+00:00",
     "forecastDate": "2026-12-27T06:00:00-06:00",
     "periodName": "Sunday",
-    "summary": "Chance Rain Showers then Partly Sunny",
-    "highTemperatureF": 42,
+    "summary": "Chance Rain then Partly Sunny",
+    "highTemperatureF": 44,
     "windSpeedMph": 8,
-    "windDirectionCardinal": "NE",
-    "windDirectionDegrees": 45
+    "windDirectionCardinal": "NNE",
+    "windDirectionDegrees": 22
   },
   "criteria": {
     "temperature_f": {
-      "target": 42,
+      "target": 44,
       "tolerance": 5
     },
     "wind_speed_mph": {
@@ -28,16 +28,16 @@
       "tolerance": 5
     },
     "wind_direction_degrees": {
-      "target": 45,
+      "target": 22,
       "tolerance": 22
     }
   },
   "results": {
-    "matched_game_count": 6,
+    "matched_game_count": 4,
     "averages": {
-      "runs": 6.83,
-      "home_runs": 0.83,
-      "game_time_minutes": 177.5
+      "runs": 12.25,
+      "home_runs": 3.5,
+      "game_time_minutes": 205.25
     }
   },
   "matches": [
@@ -49,57 +49,33 @@
       "total_runs": 15,
       "total_home_runs": 2,
       "game_time_minutes": 196,
-      "temperature_delta": 1.9,
+      "temperature_delta": 3.9,
       "wind_speed_delta": 4.1,
-      "wind_direction_delta": 16.0
+      "wind_direction_delta": 7.0
     },
     {
-      "date": "2025-04-04",
-      "historical_temperature_f": 42.3,
-      "historical_wind_speed_mph": 11.1,
-      "historical_wind_direction_degrees": 50,
-      "total_runs": 4,
-      "total_home_runs": 1,
-      "game_time_minutes": 158,
-      "temperature_delta": 0.3,
-      "wind_speed_delta": 3.1,
-      "wind_direction_delta": 5.0
-    },
-    {
-      "date": "2024-04-06",
-      "historical_temperature_f": 38.8,
-      "historical_wind_speed_mph": 11.1,
-      "historical_wind_direction_degrees": 26,
-      "total_runs": 5,
-      "total_home_runs": 0,
-      "game_time_minutes": 165,
-      "temperature_delta": 3.2,
-      "wind_speed_delta": 3.1,
-      "wind_direction_delta": 19.0
-    },
-    {
-      "date": "2023-04-26",
-      "historical_temperature_f": 40.3,
-      "historical_wind_speed_mph": 12.9,
-      "historical_wind_direction_degrees": 50,
-      "total_runs": 8,
-      "total_home_runs": 1,
-      "game_time_minutes": 167,
-      "temperature_delta": 1.7,
-      "wind_speed_delta": 4.9,
-      "wind_direction_delta": 5.0
-    },
-    {
-      "date": "2023-04-07",
-      "historical_temperature_f": 38.8,
-      "historical_wind_speed_mph": 11.4,
-      "historical_wind_direction_degrees": 48,
-      "total_runs": 2,
-      "total_home_runs": 0,
-      "game_time_minutes": 137,
-      "temperature_delta": 3.2,
-      "wind_speed_delta": 3.4,
+      "date": "2023-05-09",
+      "historical_temperature_f": 48.6,
+      "historical_wind_speed_mph": 11.5,
+      "historical_wind_direction_degrees": 25,
+      "total_runs": 10,
+      "total_home_runs": 5,
+      "game_time_minutes": 180,
+      "temperature_delta": 4.6,
+      "wind_speed_delta": 3.5,
       "wind_direction_delta": 3.0
+    },
+    {
+      "date": "2021-04-17",
+      "historical_temperature_f": 41.9,
+      "historical_wind_speed_mph": 11.9,
+      "historical_wind_direction_degrees": 14,
+      "total_runs": 17,
+      "total_home_runs": 6,
+      "game_time_minutes": 203,
+      "temperature_delta": 2.1,
+      "wind_speed_delta": 3.9,
+      "wind_direction_delta": 8.0
     },
     {
       "date": "2021-04-16",
@@ -109,9 +85,9 @@
       "total_runs": 7,
       "total_home_runs": 1,
       "game_time_minutes": 242,
-      "temperature_delta": 0.3,
+      "temperature_delta": 2.3,
       "wind_speed_delta": 2.7,
-      "wind_direction_delta": 10.0
+      "wind_direction_delta": 13.0
     }
   ]
 }

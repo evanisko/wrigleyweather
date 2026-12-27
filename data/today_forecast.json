@@ -12,13 +12,13 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-27T03:51:12.230140+00:00",
+    "generatedAt": "2026-12-27T10:53:59.593075+00:00",
     "forecastDate": "2026-12-27T06:00:00-06:00",
     "periodName": "Sunday",
-    "summary": "Chance Rain Showers then Partly Sunny",
-    "highTemperatureF": 42,
+    "summary": "Chance Rain then Partly Sunny",
+    "highTemperatureF": 44,
     "windSpeedMph": 8,
-    "windDirectionCardinal": "NE",
-    "windDirectionDegrees": 45
+    "windDirectionCardinal": "NNE",
+    "windDirectionDegrees": 22
   }
 }
