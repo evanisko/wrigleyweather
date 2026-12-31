@@ -12,12 +12,12 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2026-12-31T03:18:59.832285+00:00",
+    "generatedAt": "2026-12-31T11:50:11.409721+00:00",
     "forecastDate": "2026-12-31T06:00:00-06:00",
     "periodName": "Thursday",
-    "summary": "Patchy Fog then Partly Sunny",
-    "highTemperatureF": 45,
-    "windSpeedMph": 12,
+    "summary": "Patchy Fog then Mostly Cloudy",
+    "highTemperatureF": 42,
+    "windSpeedMph": 10,
     "windDirectionCardinal": "SSW",
     "windDirectionDegrees": 202
   }
