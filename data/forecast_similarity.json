@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:50:11.562778+00:00",
+  "generated_at": "2026-12-31T19:22:44.426000+00:00",
   "source": {
     "forecast_path": "data/today_forecast.json",
     "database_path": ".local.nosync/analytics.duckdb",
@@ -9,22 +9,22 @@
     ]
   },
   "forecast_input": {
-    "generatedAt": "2026-12-31T11:50:11.409721+00:00",
-    "forecastDate": "2026-12-31T06:00:00-06:00",
-    "periodName": "Thursday",
-    "summary": "Patchy Fog then Mostly Cloudy",
-    "highTemperatureF": 42,
-    "windSpeedMph": 10,
+    "generatedAt": "2026-12-31T19:22:44.265317+00:00",
+    "forecastDate": "2026-12-31T13:00:00-06:00",
+    "periodName": "This Afternoon",
+    "summary": "Mostly Sunny",
+    "highTemperatureF": 44,
+    "windSpeedMph": 12,
     "windDirectionCardinal": "SSW",
     "windDirectionDegrees": 202
   },
   "criteria": {
     "temperature_f": {
-      "target": 42,
+      "target": 44,
       "tolerance": 5
     },
     "wind_speed_mph": {
-      "target": 10,
+      "target": 12,
       "tolerance": 5
     },
     "wind_direction_degrees": {
