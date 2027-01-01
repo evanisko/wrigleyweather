@@ -12,13 +12,13 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2027-01-01T09:08:41.446819+00:00",
-    "forecastDate": "2027-01-01T06:00:00-06:00",
+    "generatedAt": "2027-01-01T17:52:22.909556+00:00",
+    "forecastDate": "2027-01-01T11:00:00-06:00",
     "periodName": "New Year's Day",
-    "summary": "Partly Sunny",
+    "summary": "Mostly Cloudy",
     "highTemperatureF": 42,
     "windSpeedMph": 10,
-    "windDirectionCardinal": "WNW",
-    "windDirectionDegrees": 292
+    "windDirectionCardinal": "NNE",
+    "windDirectionDegrees": 22
   }
 }
