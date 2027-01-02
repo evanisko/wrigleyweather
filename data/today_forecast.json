@@ -12,13 +12,13 @@
     "providerUrl": "https://api.weather.gov"
   },
   "todayForecast": {
-    "generatedAt": "2027-01-01T23:07:03.231247+00:00",
-    "forecastDate": "2027-01-01T17:00:00-06:00",
-    "periodName": "New Year's Day",
-    "summary": "Mostly Cloudy",
-    "highTemperatureF": 42,
-    "windSpeedMph": 15,
-    "windDirectionCardinal": "NNE",
-    "windDirectionDegrees": 22
+    "generatedAt": "2027-01-02T04:29:02.640936+00:00",
+    "forecastDate": "2027-01-02T06:00:00-06:00",
+    "periodName": "Saturday",
+    "summary": "Mostly Sunny",
+    "highTemperatureF": 41,
+    "windSpeedMph": 10,
+    "windDirectionCardinal": "E",
+    "windDirectionDegrees": 90
   }
 }
